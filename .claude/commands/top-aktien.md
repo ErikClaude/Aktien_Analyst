@@ -76,6 +76,8 @@ In `reports/JJJJ-MM-TT_recherche.yaml` je Idee:
 - `eingepreist`: niedrig | mittel | hoch
 - `bewertung` (1 Satz Einordnung), optional `setup` (2–3 Sätze, ersetzt den automatischen Text)
 - `quellen`: Liste „Quelle, Datum: Inhalt“
+- YAML-Falle: Einzeilige Texte mit „: “ (z. B. „Schlusskurs darunter: Idee falsch“) in
+  einfache Anführungszeichen setzen oder als Block mit `>-` schreiben.
 
 ## 5. Stufe 2: Endbericht und Journal
 

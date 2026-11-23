@@ -177,3 +177,10 @@ def test_eigener_name_und_titel(daten, tmp_path):
     assert pfad.name == "2026-11-20_rueckprall.md"
     text = pfad.read_text(encoding="utf-8")
     assert text.startswith("# Rückprall-Kandidaten – 20.11.2026") and "Auswahl: Regel X" in text
+
+
+def test_recherche_yaml_fehler_verstaendlich(tmp_path):
+    pfad = tmp_path / "r.yaml"
+    pfad.write_text("ideen:\n  X:\n    K: 2\n    bear: Kurs darunter: Idee falsch\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="Anführungszeichen"):
+        lade_recherche(pfad)

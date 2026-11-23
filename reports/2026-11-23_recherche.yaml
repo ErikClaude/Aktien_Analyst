@@ -1,0 +1,199 @@
+# Recherche zu den Kandidaten vom 23.11.2026 – ausgefüllt per Websuche am 23.11.2026 (vor US-/EU-Börsenstart).
+# Kursdaten: Schluss Freitag 20.11.2026 (Tokio am 23.11. Feiertag).
+# Für MET, ACGL, CNC, Kao, Scout24, Astellas: Recherche vom 20.11.2026 übernommen und um Neues ergänzt.
+# Regeln: nichts schätzen oder erfinden; fehlt etwas, "nicht gefunden" eintragen.
+# K (Kurstreiber, 0–10):
+#   8–10: bestätigter Termin in den nächsten 8 Wochen mit klarem, noch nicht eingepreistem Anlass
+#   5–7: bestätigter Termin in den nächsten 8 Wochen (z. B. Quartalszahlen), Erwartung offen
+#   2–4: Termin nur geschätzt oder später als 8 Wochen
+#   0–1: kein Termin gefunden
+# 8-Wochen-Fenster: 23.11.2026 bis 18.01.2027
+stichtag: '2026-11-23'
+ideen:
+  4503.T:
+    name: Astellas Pharma Inc.
+    K: 2
+    k_begruendung: Nächste Zahlen laut Yahoo 03.02.2027 (nicht bestätigt) – außerhalb des Fensters; kein bestätigter Termin im Fenster.
+    kurstreiber: >-
+      Kein fester Termin in den nächsten 8 Wochen. Neu: Optionsvereinbarung mit Audax Biosciences
+      (bis zu 1,34 Mrd. $ Meilensteine, 19./20.11.). Strukturelles Thema bleibt der Schutzverlust für XTANDI
+      (über 6 Mrd. $ Jahresumsatz; eine Exklusivität endete am 17.11.2026, Generika zugelassen).
+    warum_bewegt: >-
+      Anstieg nach den Halbjahreszahlen vom 04.11.2026 (Umsatz +23,4 %, Prognose angehoben); Kurs nahe dem
+      52-Wochen-Hoch, auch im Marktabverkauf vom 20.11. kaum gefallen.
+    termine:
+      - {datum: 2026-12-17, ereignis: 'Bank of Japan, Zinsentscheid (17./18.12.) – nur indirekt relevant', quelle: 'Reuters-Umfrage via KFGO, 18.11.2026'}
+    bull: Angehobene Prognose hält, Nachfolgeprodukte füllen die XTANDI-Lücke; KGV 12,8 vs. 21,8 im Branchenmedian Japan.
+    bear: >-
+      Generika drücken XTANDI-Umsätze stärker als erwartet (Value-Falle); Kurs über dem Ø-Kursziel (2.633 ¥).
+      Die Unterstützung 2.735 ¥ liegt nur 0,6 % unter dem Kurs – Schlusskurs darunter: Idee falsch.
+    eingepreist: hoch
+    bewertung: Günstig nur auf dem Papier – das niedrige KGV spiegelt den absehbaren Wegfall des wichtigsten Produkts.
+    setup: null
+    quellen:
+      - 'BioSpace (ohne Datum, ca. 19./20.11.2026): Option auf Audax-Wirkstoff, bis zu 1,34 Mrd. $'
+      - 'Investing.com (ohne Datum): Jefferies-Konferenz, Plan zum Ausgleich des XTANDI-Verlusts'
+      - 'Simply Wall St (ohne Datum): Kurs +9 % nach Prognoseanhebung'
+      - 'Targeted Oncology (ohne Datum): XTANDI-Exklusivität einer Indikation endet 17.11.2026'
+  4578.T:
+    name: Otsuka Holdings Co., Ltd.
+    K: 2
+    k_begruendung: Jahreszahlen Anfang 2027 (Datum nicht gefunden) – kein bestätigter Termin im Fenster.
+    kurstreiber: Kein fester Termin in den nächsten 8 Wochen gefunden.
+    warum_bewegt: >-
+      Q3-Zahlen am 30.10.2026: Prognose für den Betriebsgewinn um 30 Mrd. ¥ auf 500 Mrd. ¥ angehoben,
+      Nettogewinn-Prognose auf Rekord von 370 Mrd. ¥; Umsatz nach 9 Monaten +12,3 %. Im Q3 allein fiel der
+      Nettogewinn aber um rund 14 % – Margendruck. Aktie +49 % in 12 Monaten.
+    termine:
+      - {datum: 2026-12-17, ereignis: 'Bank of Japan, Zinsentscheid (17./18.12.) – nur indirekt relevant', quelle: 'Reuters-Umfrage via KFGO, 18.11.2026'}
+    bull: >-
+      Rekordprognose und Pharma-Wachstum tragen; ein Schlusskurs über der Nackenlinie 12.844 ¥ würde die
+      umgekehrte Kopf-Schulter bestätigen (Faustregel-Messziel 14.813 ¥).
+    bear: >-
+      Margendruck setzt sich fort, nach +49 % in 12 Monaten ist viel eingepreist. Schlusskurs unter
+      11.475 ¥ – Muster gescheitert, Idee falsch.
+    eingepreist: mittel
+    bewertung: Fair (KGV 16,6 vs. Branchenmedian Japan 21,8); Unterbewertung nur laut Modell von Simply Wall St.
+    setup: null
+    quellen:
+      - 'TradingView/Quartr (ohne Datum): Prognose Betriebsgewinn auf 500 Mrd. ¥ angehoben'
+      - 'Webull / Yahoo Finance (ohne Datum): Q3 mit Margendruck, Nettogewinn rund −14 %'
+      - 'Simply Wall St (ohne Datum): Modell sieht rund 16 % Unterbewertung'
+  MET:
+    name: MetLife
+    K: 4
+    k_begruendung: Fed-Zinsentscheid am 09.12.2026 (Branchenbezug); eigene Zahlen erst Anfang 2027 (Datum nicht gefunden).
+    kurstreiber: >-
+      Fed-Zinsentscheid am 09.12.2026. Neu: Auf einer J.P.-Morgan-Konferenz am 19.11. nannte das Management
+      +22 % Gewinn je Aktie im bisherigen Jahr, über dem Ziel.
+    warum_bewegt: >-
+      Starke Q3-Zahlen am 04.11. (Rekord beim bereinigten EPS, Rückkäufe), danach trotzdem schwächer;
+      ein konkreter Grund für den Rückgang wurde nicht gefunden.
+    termine:
+      - {datum: 2026-12-09, ereignis: 'Fed-Zinsentscheid (FOMC 8./9.12.)', quelle: 'Federal Reserve, Kalender Dezember 2026'}
+    bull: Gewinnwachstum über Plan und Rückkäufe; ein Schlusskurs zurück über 97,66 $ würde das Doppeltop entkräften.
+    bear: >-
+      Doppeltop bestätigt (bärisch), Kurs direkt an der Unterstützung 94,86 $ – Schlusskurs darunter: Idee falsch.
+    eingepreist: mittel
+    bewertung: Fair im Branchenvergleich (KGV 12,5 vs. 12,7).
+    setup: >-
+      Technisch angeschlagen: bestätigtes Doppeltop, Kurs an der Unterstützung, RSI 37,6. Fundamental solide
+      (Gewinn je Aktie +22 % im Jahr). Das Chartbild spricht derzeit gegen einen Einstieg – Signal schwach.
+    quellen:
+      - 'Investing.com, 19.11.2026: MetLife auf J.P.-Morgan-Konferenz, EPS +22 % im bisherigen Jahr'
+      - 'MetLife, Form 8-K (SEC), 04.11.2026: Q3-Ergebnis'
+      - 'Federal Reserve, Kalender Dezember 2026'
+  8750.T:
+    name: Daiichi Life Group, Inc.
+    K: 3
+    k_begruendung: BoJ-Zinsentscheid 17./18.12. mit Branchenbezug (Lebensversicherer); eigene Zahlen laut Yahoo 12.02.2027, nicht bestätigt.
+    kurstreiber: >-
+      Zinsentscheid der Bank of Japan am 17./18.12.2026 (Anhebung auf 1,50 % erwartet) – für Lebensversicherer
+      über die Kapitalanlagen relevant. Halbjahreszahlen vom November 2026: nicht gefunden.
+    warum_bewegt: >-
+      Kein konkreter Grund für den jüngsten Rückgang gefunden; der Doppelboden ist gescheitert. Bekannt:
+      Dividende für das laufende Jahr 72 ¥ (+32 %), Ausschüttungsquote 50 %; kein Rückkauf beschlossen.
+    termine:
+      - {datum: 2026-12-17, ereignis: 'Bank of Japan, Zinsentscheid (17./18.12.; Anhebung erwartet)', quelle: 'Reuters-Umfrage via KFGO, 18.11.2026'}
+    bull: Höhere Zinsen in Japan stützen die Kapitalerträge; Ø-Kursziel 1.993 ¥ (+16,6 %), steigende Dividende.
+    bear: >-
+      Ohne aktuelle Halbjahreszahlen fehlt die Bestätigung; Doppelboden gescheitert. Unterstützung 1.694 ¥
+      nur 0,9 % unter dem Kurs – Schlusskurs darunter: Idee falsch.
+    eingepreist: mittel
+    bewertung: Fair (KGV 12,1, erwartet 10,8).
+    setup: null
+    quellen:
+      - 'Yahoo Finance (ohne Datum): Jahreszahlen GJ 2025, Dividende 72 ¥ (+32 %), kein Rückkauf für GJ 2026'
+      - 'Daiichi Life Group, Nachricht des Finanzvorstands (ohne Datum): Ausschüttungsquote 50 %'
+      - 'Websuche 23.11.2026: Halbjahreszahlen November 2026 nicht gefunden'
+  ACGL:
+    name: Arch Capital Group
+    K: 5
+    k_begruendung: Bestätigter Branchentermin im Fenster – Rückversicherungs-Erneuerung zum 01.01.2027; Erwartung bekannt (fallende Preise), Ausmaß offen.
+    kurstreiber: >-
+      Erneuerungsrunde zum 01.01.2027 (Sachkatastrophen-Rückversicherung: KBW mindestens −10 %, J.P. Morgan
+      −10 bis −20 %) und Fed-Entscheid am 09.12.2026. Neu: Wechsel im Aufsichtsratsvorsitz am 12.11.
+    warum_bewegt: >-
+      Q3 über den Erwartungen (Kapitalerträge); Kursziele leicht angehoben (Mizuho 109 $, Morgan Stanley 113 $).
+      Insiderverkauf am 10.11.2026 zu Ø 108,54 $.
+    termine:
+      - {datum: 2026-12-09, ereignis: 'Fed-Zinsentscheid (FOMC 8./9.12.)', quelle: 'Federal Reserve, Kalender Dezember 2026'}
+      - {datum: 2027-01-01, ereignis: 'Rückversicherungs-Erneuerungsrunde (Preise erwartet −10 bis −20 %)', quelle: 'Business Insurance / Reinsurance News, ohne Datum'}
+    bull: >-
+      Niedriges KGV (8,9 vs. 12,7); fallen die Preisrückgänge milder aus, kann ein Schlusskurs über 115,19 $
+      die umgekehrte Kopf-Schulter bestätigen.
+    bear: Stärkere Preisrückgänge drücken die Margen. Unter 92,28 $ ist das Muster gescheitert und die Idee falsch.
+    eingepreist: mittel
+    bewertung: Fair bis günstig; das niedrige KGV spiegelt den erwarteten Abschwung im Preiszyklus.
+    setup: null
+    quellen:
+      - 'Arch Capital, Investor Relations, 12.11.2026: neuer Aufsichtsratsvorsitzender'
+      - 'MarketBeat, 20.11.2026: Mizuho Ziel 109 $'
+      - 'Business Insurance (ohne Datum): J.P. Morgan erwartet −10 bis −20 % zum 01.01.2027'
+  CNC:
+    name: Centene Corporation
+    K: 4
+    k_begruendung: Stichtag 01.01.2027 (neue Medicaid-Raten für rund 40 % des Medicaid-Umsatzes); Wirkung erst mit den Zahlen am 08.02.2027 (gelistet, nicht bestätigt).
+    kurstreiber: >-
+      Neue Medicaid-Raten zum 01.01.2027; Prognose 2027 mit den Q4-Zahlen (gelistet 08.02.2027). Neu: CMS
+      schlug am 20.11. Änderungen an der Star-Ratings-Methodik vor; der Vorschlag zu Medicare-Advantage-Prüfungen
+      ist weiter offen.
+    warum_bewegt: >-
+      Am 18.11. −7 % im Branchenabverkauf nach dem CMS-Prüfvorschlag; RBC hob das Kursziel am 20.11. auf 73 $
+      (Medicare Advantage ein Jahr früher an der Gewinnschwelle).
+    termine:
+      - {datum: 2027-01-01, ereignis: 'Neue Medicaid-Raten für rund 40 % des Medicaid-Umsatzes', quelle: 'Yahoo Finance, Q3-Call-Zusammenfassung (ohne Datum)'}
+    bull: Prognose 2026 über 5,20 $ EPS, erwartetes KGV 11,4; entschärfen sich die CMS-Vorschläge, kann der Branchenabschlag schwinden.
+    bear: >-
+      Regulierung bleibt binär. Umgekehrte Kopf-Schulter gescheitert, Kurs an der Unterstützung 63,36 $ –
+      Schlusskurs darunter: Idee falsch.
+    eingepreist: mittel
+    bewertung: Nach aktuellem KGV teuer, nach erwartetem (11,4) günstig – hängt an der Prognose 2027.
+    setup: >-
+      Technisch schwach nach dem Branchenabverkauf, Kurs an der Unterstützung. Fundamental Erholung mit angehobener
+      Prognose, aber hohes Regulierungsrisiko.
+    quellen:
+      - 'Investing.com, 20.11.2026: RBC hebt Kursziel auf 73 $'
+      - 'Trefis, 19.11.2026: Kursrückgang mit der Branche, keine Firmenmeldung'
+      - 'OptionBeast, 19.11.2026: CMS-Vorschlag zu Medicare-Advantage-Prüfungen'
+  4452.T:
+    name: Kao Corporation
+    K: 3
+    k_begruendung: Im Fenster nur der Stichtag Ende Dezember 2026 für das neue Aktionärsprogramm (geringe Kursrelevanz, genaues Datum nicht gefunden).
+    kurstreiber: >-
+      Neues Aktionärsprogramm erstmals zum Stichtag Ende Dezember 2026 (ob für Depots bei Scalable gültig: nicht
+      geprüft). Jahreszahlen Anfang Februar 2027. Keine neuen Meldungen seit 20.11. gefunden.
+    warum_bewegt: >-
+      Q3-Zahlen am 05.11.2026 über den Erwartungen (Betriebsgewinn 50,7 Mrd. ¥ statt 45,8 Mrd. ¥), Jahresprognose
+      bestätigt; Kurs seit Oktober von rund 3.400 ¥ auf rund 4.000 ¥.
+    termine: []
+    bull: Operative Erholung, 36 Jahre steigende Dividende; ein Schlusskurs über 4.038 ¥ würde die umgekehrte Kopf-Schulter bestätigen.
+    bear: Bewertung über dem Branchenmedian (KGV 25,7 vs. 21,7). Unter 3.360 ¥ ist das Muster gescheitert und die Idee falsch.
+    eingepreist: hoch
+    bewertung: Fair bis teuer im Branchenvergleich; die Erholung ist weitgehend im Kurs.
+    setup: null
+    quellen:
+      - 'Investing.com (ohne Datum): Q3-Betriebsgewinn 50,7 Mrd. ¥, über Erwartung'
+      - 'Kabutan, 05.11.2026: 9-Monats-Nettogewinn +24 %'
+      - 'LIMO via Yahoo! Finance Japan (ohne Datum): Aktionärsprogramm ab Stichtag Ende Dezember 2026'
+  G24.DE:
+    name: Scout24
+    K: 2
+    k_begruendung: Jahreszahlen am 25.02.2027 bestätigt – außerhalb des Fensters.
+    kurstreiber: Kein fester Termin in den nächsten 8 Wochen; Debatte, ob KI-Suchagenten Immobilienportale umgehen.
+    warum_bewegt: >-
+      Am 20.11. −8 % nach JPMorgan-Abstufung auf Neutral (Ziel 84 € statt 101 €, KI-Risiko). Am 13.11. noch
+      12-Monats-Hoch bei 91,30 €. Vorbörslich am 23.11. bei 80,48 € (−0,3 %). Operativ: Q3-Umsatz +19,7 %.
+    termine:
+      - {datum: 2027-02-25, ereignis: 'Vorläufige Jahreszahlen 2026', quelle: 'aktiencheck.de / ad-hoc-news.de, November 2026'}
+    bull: 'Zweistelliges organisches Wachstum, 60,9 % EBITDA-Marge, Rückkäufe; Deutsche Bank (126 €) und LBBW (102 €) positiv.'
+    bear: 'Setzt sich die KI-Sorge fest, drohen weitere Abstufungen. Kurs an der Unterstützung 79,47 € – Schlusskurs darunter: Idee falsch.'
+    eingepreist: mittel
+    bewertung: Günstiger als die eigene Historie; das Ø-Kursziel enthält eventuell die Abstufung vom 20.11. noch nicht.
+    setup: >-
+      Frischer Rücksetzer um 8 % nach einer Abstufung, Kurs an der Unterstützung, RSI 39. Fundamental zweistelliges
+      Wachstum; der Streitpunkt ist ein Strukturrisiko durch KI.
+    quellen:
+      - 'ad-hoc-news.de, 23.11.2026: vorbörslich 80,48 €'
+      - 'wallstreet-online.de (ohne Datum): JPMorgan senkt Kursziel wegen KI-Sorgen'
+      - 'ad-hoc-news.de / investor-verlag.de, 04.11.2026: Q3-Umsatz +19,7 %'

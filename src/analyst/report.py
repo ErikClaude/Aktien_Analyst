@@ -608,7 +608,11 @@ def schreibe_recherche_vorlage(tabelle: pd.DataFrame, top: int, pfad: Path, stic
 
 def lade_recherche(pfad: Path) -> dict:
     """Recherche-Datei lesen und prüfen (K 0–10, eingepreist, Termine mit Datum)."""
-    daten = yaml.safe_load(Path(pfad).read_text(encoding="utf-8")) or {}
+    try:
+        daten = yaml.safe_load(Path(pfad).read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError as e:
+        raise ValueError(f"Recherche-Datei ist kein gültiges YAML ({e}). Häufige Ursache: einzeiliger Text "
+                         "mit ': ' ohne Anführungszeichen.") from e
     ideen = daten.get("ideen") or {}
     fehler = []
     for t, r in ideen.items():
