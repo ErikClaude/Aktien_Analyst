@@ -220,3 +220,9 @@ def test_kgv_historie_median_gegen_ausreisser():
     close = pd.Series([100.0] * 4, index=pd.to_datetime([f"{j}-12-31" for j in (2022, 2023, 2024, 2025)]))
     eps = {"2022-12-31": 5.0, "2023-12-31": 5.0, "2024-12-31": 0.5, "2025-12-31": 5.0}  # Ausreißerjahr KGV 200
     assert kgv_historie(eps, close) == (pytest.approx(20.0), 4)
+
+
+def test_kgv_historie_fehlend_als_nan():
+    close = pd.Series([100.0], index=pd.to_datetime(["2025-12-31"]))
+    assert kgv_historie(float("nan"), close) == (pytest.approx(math.nan, nan_ok=True), 0)
+    assert kgv_historie(None, close)[1] == 0

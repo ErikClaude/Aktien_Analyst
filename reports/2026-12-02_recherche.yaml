@@ -1,0 +1,184 @@
+# Recherche zu den Kandidaten vom 02.12.2026 – ausgefüllt per Websuche am 02.12.2026.
+# Kursdaten: Japan Schluss 02.12.2026, USA/DE Schluss 01.12.2026.
+# Regeln: nichts schätzen oder erfinden; fehlt etwas, "nicht gefunden" eintragen.
+# K (Kurstreiber, 0–10):
+#   8–10: bestätigter Termin in den nächsten 8 Wochen mit klarem, noch nicht eingepreistem Anlass
+#   5–7: bestätigter Termin in den nächsten 8 Wochen (z. B. Quartalszahlen), Erwartung offen
+#   2–4: Termin nur geschätzt oder später als 8 Wochen
+#   0–1: kein Termin gefunden
+# 8-Wochen-Fenster: 02.12.2026 bis 27.01.2027
+# Marktlage: schwächster November seit 2008 (Motley Fool, 01.12.2026); Erholung am 01.12., Zinssorgen bremsen.
+stichtag: '2026-12-02'
+ideen:
+  HST:
+    name: Host Hotels & Resorts
+    K: 4
+    k_begruendung: 'Fed-Zinsentscheid am 09.12.2026 mit Branchenbezug (Immobilien-REIT); eigene Zahlen laut Yahoo 17.02.2027, nicht bestätigt.'
+    kurstreiber: >-
+      Fed-Zinsentscheid am 09.12.2026 – für ein Hotel-REIT über Finanzierungskosten und Bewertung relevant.
+      Eigene Meldungen aus November 2026 nicht gefunden.
+    warum_bewegt: >-
+      Stetiger Anstieg (+45 % in 12 Monaten); die Prognose 2026 wurde im Jahresverlauf angehoben, im Juli kam eine
+      Sonderdividende von 0,72 $ aus dem Verkauf der Four-Seasons-Hotels. Einen aktuellen Auslöser fand ich nicht.
+    termine:
+      - {datum: 2026-12-09, ereignis: 'Fed-Zinsentscheid (FOMC 8./9.12.)', quelle: 'Federal Reserve, Kalender Dezember 2026'}
+    bull: >-
+      Ein Schlusskurs über der Nackenlinie 26,02 $ würde den Doppelboden bestätigen; Gewinnschätzung fürs nächste
+      Jahr +10 % in 90 Tagen.
+    bear: >-
+      Steigende Zinsen belasten REITs; der Kurs liegt nahe dem 52-Wochen-Hoch und kaum unter dem Ø-Kursziel (26,45 $).
+      Schlusskurs unter 24,04 $ heißt, die Idee ist falsch.
+    eingepreist: hoch
+    bewertung: 'Fair (KGV 18,9); für REITs ist der operative Mittelzufluss (AFFO) aussagekräftiger – laut Quelle 2,10–2,16 $ je Aktie für 2026.'
+    setup: null
+    quellen:
+      - 'Simply Wall St (ohne Datum): Prognose 2026 angehoben, Sonderdividende'
+      - 'SEC 8-K Host Hotels (2026): Dividende 0,20 $ plus Sonderdividende 0,72 $'
+      - 'Yahoo Finance (ohne Datum): Dividende in normalem Abschwung gedeckt, AFFO-Prognose entscheidend'
+  4578.T:
+    name: Otsuka Holdings Co., Ltd.
+    K: 2
+    k_begruendung: 'Jahreszahlen laut Yahoo 12.02.2027, nicht bestätigt – außerhalb des Fensters.'
+    kurstreiber: 'Kein fester Termin in den nächsten 8 Wochen gefunden; keine neuen Meldungen seit 23.11. gefunden.'
+    warum_bewegt: >-
+      Prognose am 30.10.2026 auf Rekord-Betriebsgewinn von 500 Mrd. ¥ angehoben; die umgekehrte Kopf-Schulter ist
+      inzwischen bestätigt (Kurs knapp über der Nackenlinie 12.865 ¥). Im Q3 allein Margendruck (Nettogewinn rund −14 %).
+    termine:
+      - {datum: 2026-12-17, ereignis: 'Bank of Japan, Zinsentscheid (17./18.12.) – nur indirekt relevant', quelle: 'Reuters-Umfrage via KFGO, 18.11.2026'}
+    bull: 'Rekordprognose und Pharma-Wachstum; Muster bestätigt, Faustregel-Messziel im Bericht.'
+    bear: >-
+      Der Kurs liegt nur 0,5 % über der Nackenlinie – ein Rücklauf darunter schwächt das Signal. Schlusskurs unter
+      11.910 ¥ heißt, das Muster ist gescheitert und die Idee falsch.
+    eingepreist: mittel
+    bewertung: 'Günstig im Branchenvergleich (KGV 17,6); Unterbewertung sonst nur laut Modell (Simply Wall St).'
+    setup: null
+    quellen:
+      - 'TradingView/Quartr (ohne Datum): Prognose Betriebsgewinn 500 Mrd. ¥'
+      - 'Webull / Yahoo Finance (ohne Datum): Q3 mit Margendruck'
+  4503.T:
+    name: Astellas Pharma Inc.
+    K: 2
+    k_begruendung: 'Nächste Zahlen laut Yahoo 03.02.2027 (nicht bestätigt) – außerhalb des Fensters.'
+    kurstreiber: >-
+      Kein fester Termin. Laut Japan Times soll ein in China inhaftierter Mitarbeiter am 14.12. freikommen (geringe
+      Kursrelevanz). Strukturelles Thema bleibt der Schutzverlust für XTANDI.
+    warum_bewegt: >-
+      Weiterer Anstieg nach der Prognoseanhebung vom 04.11. und der Audax-Lizenzoption (bis 1,34 Mrd. $); Kurs nahe
+      dem 52-Wochen-Hoch, RSI 69 – knapp unter überkauft.
+    termine: []
+    bull: 'Angehobene Prognose hält; Nachfolgeprodukte füllen die XTANDI-Lücke.'
+    bear: >-
+      Kurs 7 % über dem Ø-Kursziel (2.714 ¥), XTANDI-Generika als Value-Falle-Risiko. Schlusskurs unter der
+      Unterstützung 2.735 ¥ heißt, die Idee ist falsch.
+    eingepreist: hoch
+    bewertung: 'Günstig nur auf dem Papier – das niedrige KGV spiegelt den absehbaren Wegfall des wichtigsten Produkts.'
+    setup: null
+    quellen:
+      - 'Japan Times / Nikkei Asia (November 2026): Freilassung des Mitarbeiters am 14.12. erwartet'
+      - 'BioSpace (ohne Datum): Audax-Option bis 1,34 Mrd. $'
+      - 'Targeted Oncology (ohne Datum): XTANDI-Exklusivität einer Indikation endete 17.11.2026'
+  8795.T:
+    name: T&D Holdings, Inc.
+    K: 3
+    k_begruendung: 'BoJ-Zinsentscheid 17./18.12. mit Branchenbezug (Lebensversicherer); eigene Zahlen laut Yahoo 12.02.2027, nicht bestätigt.'
+    kurstreiber: >-
+      Zinsentscheid der Bank of Japan am 17./18.12.2026 (Anhebung erwartet) – höhere Zinsen betreffen die Kapitalanlagen
+      von Lebensversicherern. Halbjahreszahlen vom November 2026 nicht gefunden.
+    warum_bewegt: >-
+      +46 % in 12 Monaten; Aktienrückkauf über 30 Mrd. ¥ im September abgeschlossen, Ausschüttungsziel 60 % des Gewinns.
+      Einen aktuellen Auslöser fand ich nicht.
+    termine:
+      - {datum: 2026-12-17, ereignis: 'Bank of Japan, Zinsentscheid (17./18.12.; Anhebung erwartet)', quelle: 'Reuters-Umfrage via KFGO, 18.11.2026'}
+    bull: 'Ein Schlusskurs über der Nackenlinie 5.095 ¥ würde den Doppelboden bestätigen; Gewinnschätzung +5,6 % in 90 Tagen.'
+    bear: >-
+      Ohne aktuelle Halbjahreszahlen fehlt die Bestätigung; Kurs nahe dem 52-Wochen-Hoch. Schlusskurs unter 4.578 ¥
+      heißt, die Idee ist falsch.
+    eingepreist: mittel
+    bewertung: 'Fair (KGV 16,2, erwartet 12,3).'
+    setup: null
+    quellen:
+      - 'The Globe and Mail (ohne Datum): Rückkauf nähert sich 27 Mrd. ¥'
+      - 'japanir.jp, 01.09.2026: Stand des Aktienrückkaufs'
+      - 'Websuche 02.12.2026: Halbjahreszahlen November 2026 nicht gefunden'
+  BBY:
+    name: Best Buy
+    K: 2
+    k_begruendung: 'Q3 bereits am 24.11. berichtet; nächste Zahlen laut Yahoo 02.03.2027 – außerhalb des Fensters.'
+    kurstreiber: 'Kein fester Termin im Fenster; das Weihnachtsgeschäft zeigt sich erst mit den Q4-Zahlen.'
+    warum_bewegt: >-
+      Q3-Zahlen am 24.11.2026 deutlich über den Erwartungen (vergleichbare Umsätze +6,1 %, bestes Plus seit fünf Jahren;
+      bereinigtes EPS 1,62 $), Jahresprognose zum zweiten Mal angehoben. Truist hob das Kursziel auf 111 $.
+    termine: []
+    bull: 'Starkes Weihnachtsgeschäft bestätigt das Momentum; erster Bericht des neuen CEO Jason Bonfig war stark.'
+    bear: >-
+      Q4 soll langsamer wachsen (2–4 %), Zoll-Erstattungen fallen weg, Speicherkosten schwanken; der Kurs liegt über
+      dem Ø-Kursziel (99,81 $). Schlusskurs unter der Unterstützung 100,58 $ heißt, die Idee ist falsch.
+    eingepreist: hoch
+    bewertung: 'Fair (KGV 14,7, erwartet 14,0).'
+    setup: null
+    quellen:
+      - 'CNBC, 24.11.2026: Best Buy Q3 2027'
+      - 'Investing.com (ohne Datum): Q3-Folien, Prognose angehoben'
+      - 'Benzinga (November 2026): Analysten heben Kursziele, Truist 111 $'
+  2002.T:
+    name: Nisshin Seifun Group Inc.
+    K: 2
+    k_begruendung: 'Nächste Zahlen laut Yahoo 29.01.2027 (nicht bestätigt) – knapp außerhalb des Fensters.'
+    kurstreiber: 'Kein fester Termin; laufender Aktienrückkauf bis 20 Mrd. ¥ (Zeitraum nicht gefunden).'
+    warum_bewegt: >-
+      Halbjahreszahlen am 28.10.2026 – Umsatzprognose auf 900 Mrd. ¥ angehoben, Rückkauf angekündigt; der Gewinnsprung
+      kam überwiegend aus Einmaleffekten. Keine neuen Meldungen seit 20.11. gefunden.
+    termine: []
+    bull: 'Rückkauf stützt den Kurs; KGV unter dem Branchenmedian.'
+    bear: >-
+      Operativ kaum Wachstum, Kurs über dem Ø-Kursziel (2.374 ¥). Schlusskurs unter der Unterstützung 2.312 ¥ heißt,
+      die Idee ist falsch.
+    eingepreist: hoch
+    bewertung: 'Fair; ohne Einmaleffekte wäre das KGV höher.'
+    setup: null
+    quellen:
+      - 'media-ir.com (ohne Datum): Rückkauf bis 20 Mrd. ¥, Umsatzprognose 900 Mrd. ¥'
+      - 'Websuche 02.12.2026: keine neuen Meldungen gefunden'
+  ZAL.DE:
+    name: Zalando
+    K: 2
+    k_begruendung: 'Jahreszahlen laut Yahoo 11.03.2027 (nicht bestätigt) – außerhalb des Fensters.'
+    kurstreiber: >-
+      Kein fester Termin im Fenster. Hauptaktionär Anders Holch Povlsen kaufte im November für gut 20 Mio. € Aktien nach.
+      Wie Black Friday lief, zeigt sich erst mit den Jahreszahlen.
+    warum_bewegt: >-
+      Q3 am 03.11.2026 – Umsatz +5,1 % auf 3,17 Mrd. €, bereinigtes EBIT +10,6 %, Ausblick bestätigt; aber Nettoverlust
+      von 18 Mio. € (Integration von About You). JPMorgan hob das Ziel auf 34 €.
+    termine: []
+    bull: 'Das B2B-Geschäft wächst stark (+28 %); Insiderkäufe; Ø-Kursziel um 33–35 € liegt über dem Kurs.'
+    bear: >-
+      Umsatzwachstum nur am unteren Ende der Prognose, Bruttomarge bestenfalls stabil. Schlusskurs unter der Unterstützung
+      27,54 € heißt, die Idee ist falsch.
+    eingepreist: mittel
+    bewertung: 'Aktuelles KGV (127) durch Einmalkosten verzerrt; erwartetes KGV 15,1 – fair.'
+    setup: null
+    quellen:
+      - 'goldesel.de (November 2026): Q3 über Schätzungen, Ausblick bestätigt'
+      - 'aktiencheck.de (November 2026): Povlsen kauft für gut 20 Mio. € nach'
+      - 'investor-verlag.de (November 2026): JPMorgan Ziel 34 €'
+  8001.T:
+    name: ITOCHU Corporation
+    K: 2
+    k_begruendung: 'Nächste Zahlen laut Yahoo 05.02.2027, nicht bestätigt – außerhalb des Fensters.'
+    kurstreiber: >-
+      Kein fester Termin im Fenster. Laufender Aktienrückkauf über 300 Mrd. ¥ (Zeitraum 04.08.2026 bis 29.01.2027).
+    warum_bewegt: >-
+      Rekord-Halbjahresgewinn am 04.11.2026 (Nettogewinn +16 % auf 580,5 Mrd. ¥), Jahresprognose 950 Mrd. ¥ bestätigt;
+      schwächere Energie- und Chemieerträge im zweiten Halbjahr erwartet.
+    termine: []
+    bull: 'Rekordergebnisse, Rückkauf und Gesamtausschüttung von mindestens 604 Mrd. ¥ stützen den Kurs.'
+    bear: >-
+      Ein Doppeltop ist in Bildung (bärisch); Bewertung gegenüber der eigenen Historie teuer. Schlusskurs unter der
+      Unterstützung 2.286 ¥ heißt, die Idee ist falsch.
+    eingepreist: hoch
+    bewertung: 'Teuer gegenüber der eigenen Historie (KGV 16,8), fair zur Branche.'
+    setup: null
+    quellen:
+      - 'Investing.com (November 2026): Rekord-Halbjahresgewinn, Prognose bestätigt'
+      - 'BigGo Finance (August 2026): Rückkauf 300 Mrd. ¥'
+      - 'Japan Business Substack (November 2026): Handelshäuser im Vergleich'

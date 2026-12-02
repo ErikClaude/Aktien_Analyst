@@ -193,7 +193,8 @@ def kgv_historie(eps_historie: dict | None, close: pd.Series | None,
     Nur Jahre mit positivem Gewinn und vorhandenem Kurs. Bei abweichender
     Berichtswährung (z. B. ADRs) nicht berechenbar. Rückgabe (Schnitt, Anzahl Jahre).
     """
-    if not eps_historie or close is None or close.empty or not waehrung_ok:
+    # eps_historie kann in einer Tabelle als NaN (float) ankommen, wenn sie fehlt
+    if not isinstance(eps_historie, dict) or not eps_historie or close is None or close.empty or not waehrung_ok:
         return math.nan, 0
     werte = []
     for datum, eps in eps_historie.items():
