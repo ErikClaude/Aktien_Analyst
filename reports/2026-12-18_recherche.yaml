@@ -1,0 +1,184 @@
+# Recherche zu den Kandidaten vom 18.12.2026 – ausgefüllt per Websuche am 18.12.2026.
+# Kursdaten: Japan Schluss 18.12., USA 17.12., Deutschland 16.12. (Yahoo ohne Xetra-Schluss 17.12.).
+# Regeln: nichts schätzen oder erfinden; fehlt etwas, "nicht gefunden" eintragen.
+# K (Kurstreiber, 0–10):
+#   8–10: bestätigter Termin in den nächsten 8 Wochen mit klarem, noch nicht eingepreistem Anlass
+#   5–7: bestätigter Termin in den nächsten 8 Wochen (z. B. Quartalszahlen), Erwartung offen
+#   2–4: Termin nur geschätzt oder später als 8 Wochen
+#   0–1: kein Termin gefunden
+# 8-Wochen-Fenster: 18.12.2026 bis 12.02.2027
+# Marktlage: Fed erhöhte am 09.12. auf 4,00–4,25 % (zwei weitere Erhöhungen 2027 signalisiert); BoJ am 18.12. auf 1,5 %;
+# S&P 500 am 17.12. +3,2 % auf 7.196,60, 8 % unter dem Hoch.
+stichtag: '2026-12-18'
+ideen:
+  HST:
+    name: Host Hotels & Resorts
+    K: 3
+    k_begruendung: 'Zahlen laut Yahoo am 10.02.2027 – im Fenster, aber nicht bestätigt.'
+    kurstreiber: 'Q4-Zahlen voraussichtlich Anfang/Mitte Februar 2027 (Datum nicht bestätigt).'
+    warum_bewegt: >-
+      Am 08./09.12. noch 12-Monats-Hoch nach Analysten-Hochstufung (Citigroup), danach in 10 Handelstagen −7,5 %
+      bis 16.12.; ein konkreter Grund wurde nicht gefunden. Der Doppelboden ist gescheitert.
+    termine:
+      - {datum: 2027-02-10, ereignis: 'Q4-Zahlen (laut Yahoo, nicht bestätigt)', quelle: 'Yahoo Finance, Stand 18.12.2026'}
+    bull: 'Analystenkonsens „Moderate Buy“, Ø-Kursziel 26,94 $ (+12 %); Gewinnschätzung +11 % in 90 Tagen.'
+    bear: >-
+      Steigende Zinsen (Fed signalisiert zwei weitere Erhöhungen 2027) belasten Immobilienwerte.
+      Schlusskurs unter der Unterstützung 23,42 $ heißt, die Idee ist falsch.
+    eingepreist: mittel
+    bewertung: 'Günstig im Branchenvergleich (KGV 17,7 vs. 28,6 bei US-Immobilienwerten); bei REITs ist der operative Mittelzufluss aussagekräftiger.'
+    setup: null
+    quellen:
+      - 'Defense World, 08.12.2026: 12-Monats-Hoch nach Analysten-Hochstufung'
+      - 'Daily Political, 09.12.2026: Citigroup erwartet steigenden Kurs'
+      - 'StockInvest (ohne Datum): Schluss 16.12. bei 23,67 $, −7,5 % in 10 Sitzungen'
+  COP:
+    name: ConocoPhillips
+    K: 4
+    k_begruendung: 'Q4-Zahlen mit Investitionsbudget 2027 im Februar erwartet (laut Yahoo 04.02.2027, nicht bestätigt).'
+    kurstreiber: >-
+      Q4-Zahlen und detailliertes Investitionsbudget 2027 im Februar 2027 (Investitionen sollen leicht unter 2026 liegen).
+      Haupttreiber bleibt der Ölpreis.
+    warum_bewegt: >-
+      Ölpreise unter Druck nach einer IEA-Prognose mit schrumpfender Nachfrage und Angebotsüberschuss bis 2027;
+      laut einer Quelle fiel die Aktie an einem Tag um 5 %. Das Muster „Ausbruch nach unten“ ist bestätigt.
+    termine:
+      - {datum: 2027-02-04, ereignis: 'Q4-Zahlen und Budget 2027 (laut Yahoo, nicht bestätigt)', quelle: 'Yahoo Finance; Trefis, 13.11.2026'}
+    bull: >-
+      Kostendeckung beim freien Cashflow bereits bei einem Ölpreis um 45 $ (WTI); Gewinnschätzung +16 % in 90 Tagen,
+      Ø-Kursziel 154,31 $ (+21 %).
+    bear: >-
+      Fällt WTI dauerhaft unter rund 77 $, sieht eine Quelle weiteren Abwärtsdruck. Schlusskurs unter der Unterstützung
+      122,46 $ heißt, die Idee ist falsch.
+    eingepreist: mittel
+    bewertung: 'Fair (KGV 13,4 vs. 12,7 in der Branche); stark vom Ölpreis abhängig.'
+    setup: null
+    quellen:
+      - 'Trefis, 13.11.2026: Budget 2027 mit den Q4-Zahlen im Februar'
+      - 'Finexus (ohne Datum): Kursrutsch um 5 % nach IEA-Prognose'
+      - 'Simply Wall St (ohne Datum): Produktionsausbau und Ausschüttungen'
+  SWK:
+    name: Stanley Black & Decker
+    K: 3
+    k_begruendung: 'Zahlen laut Yahoo 03.02.2027 – im Fenster, aber nicht bestätigt.'
+    kurstreiber: >-
+      Q4-Zahlen voraussichtlich Anfang Februar 2027; zum Jahreswechsel geplante Preiserhöhungen sollen den Wegfall der
+      Zoll-Rückerstattungen ausgleichen.
+    warum_bewegt: >-
+      Prognose am 04.11.2026 angehoben (bereinigtes EPS 5,95–6,25 $), getrieben von Rückerstattungen der IEEPA-Zölle;
+      Aktie +36 % in 12 Monaten, zuletzt −8 Pp. gegenüber dem S&P 500 in einem Monat. Ein Grund für den Rückgang wurde nicht gefunden.
+    termine:
+      - {datum: 2027-02-03, ereignis: 'Q4-Zahlen (laut Yahoo, nicht bestätigt)', quelle: 'Yahoo Finance, Stand 18.12.2026'}
+    bull: 'Preiserhöhungen gleichen Kostendruck aus; Ø-Kursziel 115,73 $ (+18 %).'
+    bear: >-
+      Die Zoll-Rückerstattungen laufen 2027 aus, Zölle und Inflation bleiben Gegenwind. Schlusskurs unter der
+      Unterstützung 96,11 $ heißt, die Idee ist falsch.
+    eingepreist: mittel
+    bewertung: 'Optisch günstig (KGV 17,5 vs. 21,0), aber der Gewinn ist durch einmalige Zoll-Rückerstattungen erhöht.'
+    setup: null
+    quellen:
+      - 'CFO Dive (November 2026): Prognose angehoben dank Zoll-Rückerstattungen'
+      - 'Investing.com (ohne Datum): Goldman-Sachs-Konferenz, Wachstum als Belastung'
+      - 'Motley Fool, 17.12.2026: drei Kernpunkte zur Aktie'
+  9201.T:
+    name: Japan Airlines Co., Ltd.
+    K: 3
+    k_begruendung: 'Zahlen im Februar 2027 (Yahoo 03.02., TradingView 04.02.) – im Fenster, Datum widersprüchlich.'
+    kurstreiber: 'Q3-Zahlen Anfang Februar 2027 (Datum zwischen Quellen widersprüchlich).'
+    warum_bewegt: >-
+      Starke Nachfrage durch Auslandstouristen; Kurs nahe dem 52-Wochen-Hoch. Aktuelle Meldungen aus Dezember 2026 nicht gefunden.
+    termine:
+      - {datum: 2027-02-04, ereignis: 'Q3-Zahlen (TradingView; Yahoo nennt 03.02.)', quelle: 'TradingView (ohne Datum)'}
+    bull: 'Tourismusboom hält an; Gewinnschätzung +7,5 % in 90 Tagen.'
+    bear: >-
+      Weniger Gruppenreisen aus China, Kurs bereits am Ø-Kursziel (3.663 ¥). Die Unterstützung 3.643 ¥ liegt nur
+      0,2 % unter dem Kurs – Schlusskurs darunter heißt, die Idee ist falsch.
+    eingepreist: hoch
+    bewertung: 'Fair (KGV 15,5 vs. 14,3 in der Branche Japan).'
+    setup: null
+    quellen:
+      - 'MarketScreener (ohne Datum): Gewinne steigen durch Inbound-Tourismus, China-Ausblick schwächer'
+      - 'Japan Today (ohne Datum): Rekordumsätze der großen Airlines'
+      - 'TradingView (ohne Datum): nächste Zahlen 04.02.2027'
+  ZAL.DE:
+    name: Zalando
+    K: 2
+    k_begruendung: 'Jahreszahlen laut Yahoo 11.03.2027 – außerhalb des Fensters.'
+    kurstreiber: 'Kein fester Termin im Fenster; Debatte, ob KI-Agenten Kunden an Plattformen vorbeiführen.'
+    warum_bewegt: >-
+      Deutsche Bank stufte am 04.12. auf Halten ab (Ziel 31 € statt 35 €; Sorge um Wachstum und KI-Agenten). Am 15.12.
+      −4 % auf 26,50 € bei schwachem Konsumsektor und enttäuschenden ZEW-Erwartungen. Großaktionär Povlsen kauft seit 04.12. mehrfach nach.
+    termine: []
+    bull: 'Insiderkäufe; operativ Umsatz +5 % und bereinigtes EBIT +11 % im Q3; Ø-Kursziel 35,70 € (vermutlich teils veraltet).'
+    bear: >-
+      Ein Doppeltop ist in Bildung, Abstufungen wegen KI-Risiko. Schlusskurs unter der Unterstützung 26,17 € heißt,
+      die Idee ist falsch.
+    eingepreist: mittel
+    bewertung: 'Aktuelles KGV durch Einmalkosten verzerrt; erwartetes KGV 13,4 – fair.'
+    setup: null
+    quellen:
+      - 'aktiencheck.de, Dezember 2026: Deutsche Bank stuft ab, Ziel 31 €'
+      - 'aktiencheck.de, 09.12.2026: Povlsen kauft, die Börse nicht'
+      - 'aktiencheck.de, 15.12.2026: Schluss 26,50 €, schwache ZEW-Erwartungen'
+  SJM:
+    name: J.M. Smucker Company (The)
+    K: 2
+    k_begruendung: 'Q3-Zahlen laut Yahoo 25.02.2027 – außerhalb des Fensters.'
+    kurstreiber: 'Kein fester Termin im Fenster.'
+    warum_bewegt: >-
+      Q2-Zahlen am 24.11.2026 über den Erwartungen (bereinigtes EPS 3,20 $, inkl. 0,22 $ aus Zoll-Rückerstattungen),
+      Prognose auf 10,80–11,20 $ angehoben; Umsatz −2 %, Hostess-Snacks weiter schwach.
+    termine: []
+    bull: 'Angehobene Prognose; erwartetes KGV 13,2; Ø-Kursziel 143,29 $ (+16 %).'
+    bear: >-
+      Ein Doppeltop ist in Bildung, der Umsatz schrumpft, der Gewinn ist durch Zoll-Rückerstattungen erhöht.
+      Schlusskurs unter der Unterstützung 119,38 $ heißt, die Idee ist falsch.
+    eingepreist: mittel
+    bewertung: 'Aktuelles KGV (56) durch Abschreibungen verzerrt; erwartetes KGV 13,2 – fair, aber ohne Umsatzwachstum.'
+    setup: null
+    quellen:
+      - 'StockTitan (November 2026): Prognose auf 10,80–11,20 $ angehoben'
+      - 'Investing.com (November 2026): Gewinnplus mit Einschränkung durch Zoll-Rückerstattungen'
+      - 'Food Business News (ohne Datum): Sweet Baked Snacks erholt sich nur langsam'
+  BBY:
+    name: Best Buy
+    K: 2
+    k_begruendung: 'Q4-Zahlen laut Yahoo 02.03.2027 – außerhalb des Fensters.'
+    kurstreiber: 'Kein fester Termin; das Weihnachtsgeschäft zeigt sich erst mit den Q4-Zahlen.'
+    warum_bewegt: >-
+      Nach dem 52-Wochen-Hoch bei 107,54 $ Anfang Dezember Gewinnmitnahmen (−3,3 % an einem Tag); Sorge um stark
+      steigende Speicherpreise (Computer über 35 % des Umsatzes). Das Doppeltop ist bestätigt.
+    termine: []
+    bull: 'Prognose im November zum zweiten Mal angehoben; KGV 13,3 vs. Branche 17,2.'
+    bear: >-
+      Bärisches Muster bestätigt, Kurs direkt an der Unterstützung 93,18 $ (−0,3 %) – Schlusskurs darunter heißt, die Idee ist falsch.
+    eingepreist: mittel
+    bewertung: 'Günstig im Branchenvergleich, aber höhere Preise statt mehr Stückzahlen tragen das Wachstum.'
+    setup: >-
+      Technisch angeschlagen – bestätigtes Doppeltop und Kurs an der Unterstützung nach Gewinnmitnahmen. Fundamental
+      ein starkes Q3, aber Gegenwind durch Speicherpreise. Signal schwach.
+    quellen:
+      - 'Finexus (ohne Datum): −3,3 % durch Gewinnmitnahmen, Test der 50-Tage-Linie'
+      - 'Yahoo Finance (ohne Datum): weniger PCs zu höheren Preisen'
+      - 'CNBC, 24.11.2026: Q3-Zahlen'
+  MAS:
+    name: Masco
+    K: 4
+    k_begruendung: 'Q4-Zahlen mit Prognose 2027 laut Quellen am 09.02.2027 – im Fenster, nicht vom Unternehmen bestätigt.'
+    kurstreiber: 'Q4-Zahlen und erste Prognose für 2027 voraussichtlich am 09.02.2027.'
+    warum_bewegt: >-
+      Truist stufte ab und senkte das Ziel auf 80 $ (schwächere Sanitär-Nachfrage 2027); das Management rechnet nicht mit
+      einer Markterholung 2027. Das Doppeltop ist bestätigt.
+    termine:
+      - {datum: 2027-02-09, ereignis: 'Q4-Zahlen und Prognose 2027 (erwartet)', quelle: 'Yahoo Finance; TradingView/MarketBeat (ohne Datum)'}
+    bull: 'Oppenheimer sieht rund 8 % Gewinnwachstum 2027 ohne Rückerstattungen (Ziel 90 $).'
+    bear: >-
+      Zoll-Rückerstattungen fallen 2027 weg, Kosten steigen, Endmärkte schwach. Bärisches Muster bestätigt;
+      Schlusskurs unter der Unterstützung 76,21 $ heißt, die Idee ist falsch.
+    eingepreist: mittel
+    bewertung: 'Optisch günstig (KGV 16,8 vs. 21,0), aber Gewinn 2026 durch Zoll-Rückerstattungen erhöht.'
+    setup: null
+    quellen:
+      - 'Investing.com (Dezember 2026): Truist stuft ab, Ziel 80 $'
+      - 'Yahoo Finance (ohne Datum): Masco rechnet nicht mit Erholung 2027'
+      - 'Seeking Alpha (ohne Datum): Abstufung auf Neutral'
