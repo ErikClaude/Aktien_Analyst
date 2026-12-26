@@ -152,3 +152,23 @@ Optionale Argumente: Markt (z. B. `de`, `us`, `jp`), Stil (z. B. `ueberverkauft`
 - Technische Signale und Chartmuster sind umstritten und funktionieren nicht verlässlich. Sie sind Hinweise, keine Vorhersagen.
 - Hohes Potenzial geht fast immer mit hohem Risiko einher – das im Bericht klar sagen.
 - Das Journal ist der Prüfstein: Regelmäßig auswerten, wie Ideen mit hohem Score im Vergleich zum Index gelaufen sind, und das Ergebnis offen berichten, auch wenn es schlecht ist.
+
+## 11. Sicherheitsprüfung: alles Neue mit SkillSpector prüfen
+
+Gilt dauerhaft, bis ich es ausdrücklich verbiete.
+
+- **Was:** Jeder neue oder aktualisierte Skill, jedes Plugin, jeder MCP-Server, Hook oder Befehl aus fremder Quelle, jedes fremde Repo und jede neue Python-Abhängigkeit (über `requirements.txt`).
+- **Wann:** Vor dem Installieren oder Ausführen, und zwar genau die Version, die installiert wird.
+- **Wie:** Nach dem Skill `skill-inspector` vorgehen: `skillspector scan <ziel> --no-llm --format json --output <bericht außerhalb des Ziels>`, danach die Quelle selbst lesen.
+- **Freigabe:** Nur ohne Rückfrage installieren, wenn die Empfehlung `SAFE` lautet, die Analyse vollständig ist (`analysis_completeness.is_complete`) und es keinen Fund mit HIGH oder CRITICAL gibt. Sonst nicht installieren, sondern mir die Funde erklären und auf mein OK warten.
+- **Exit-Code reicht nicht:** `skillspector` kann trotz HIGH-Funden mit 0 enden. Immer den JSON-Bericht lesen.
+- **Ergebnis nennen:** Punktzahl, Empfehlung und wichtige Funde kurz im Chat angeben. Ein sauberer Scan ist ein Indiz, keine Garantie.
+- **Kein LLM-Modus** ohne mein OK, weil er Dateiinhalte an einen Anbieter schickt. Auch mit `--no-llm` gehen Namen und Versionen von Abhängigkeiten an OSV.dev (Datenbank für Sicherheitslücken).
+
+Fehlt der Befehl `skillspector` (neue Cloud-Sitzung), zuerst installieren (Version 2.14.0, fester Commit):
+
+```bash
+uv tool install --python 3.13 'skillspector @ git+https://github.com/NVIDIA/SkillSpector.git@507556b02a3025923859f9e6bc3b539d46ef8c4e'
+```
+
+Klappt das nicht, das offen sagen und nichts Neues ungeprüft installieren.
